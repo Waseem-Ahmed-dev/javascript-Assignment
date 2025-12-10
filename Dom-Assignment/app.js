@@ -95,15 +95,18 @@ function Checkagreement(){
     const value = document.querySelector("#options").value;
     document.querySelector("#selectedValue").innerHTML = value;
   }
+  
 // Q17
   function showDateTime() {
     const now = new Date();
     document.querySelector("#dateTime").innerHTML = now;
   }
+
 //   Q18
  function hidePara() {
     document.querySelector("#togglePara").style.display = "none";
   }
+
 //   Q19
   function checkAge() {
     const age = Number(document.querySelector("#age").value);
@@ -115,6 +118,7 @@ function Checkagreement(){
       result.innerHTML = "Not Eligible";
     }
   }
+
 //   Q20
   function clearBox() {
     document.querySelector("#searchBox").value = "";
