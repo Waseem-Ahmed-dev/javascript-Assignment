@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <h1>Hello Dom</h1>
+
+
+    <!--Q1 -->
+<p id="message">Hello</p>
+
+
+<!--Q2-->
+<input type="text" id="nameInput" placeholder="Enter Your Name">
+<button onclick="showName ()">Sumbit</button>
+
+<div id="result"></div><br  /><br   />
+
+
+<!-- Q3 -->
+<div id="container">
+    <button onclick="changeColor ('lightblue')">
+        Click
+    </button>
+</div>
+
+
+<!-- Q4 -->
+<h1 id="mainTitle" onclick="Changecolor('red')">World</h1>
+
+
+<!-- Q5 -->
+<input type="text" id="num1" placeholder="Enter a Number">
+<button onclick="showNumber()">Sumbit</button>
+<p id="output"></p>
+
+
+<!-- Q6 -->
+ <button class="sumbit-btn" onclick="log ()">Sumbit</button><br   /><br    />
+
+
+ <!-- Q7 -->
+ <input type="text" id="first" placeholder="Enter First Number">
+ <input type="text" id="second" placeholder="Enter Second Number">
+ <button onclick=" addNumbers ()">Add</button>
+<p>Sum: <span id="sum">0</span></p>
+
+
+<!-- Q8 -->
+<p class="description">Hello DOM</p>
+ <button onclick="updateText()">Update</button><br   /><br   />
+
+
+ <!--Q9 -->
+ <div id="box" onclick="greenColor('green')">Green Color</div><br   /><br   />
+
+
+ <!-- Q10 -->
+  <input type="text" id="email" placeholder="Enter Your Email"><br>
+  <button onclick="emailLog()">Sumbit</button>
+
+
+  <!-- Q11 -->
+   <p id="para" onclick="changeSize()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta eveniet provident ipsa velit porro! Incidunt natus consequatur hic error nemo officiis, beatae aut quidem, maiores totam enim, quae rem delectus?</p>
+
+
+   <!-- Q12 -->
+    <input type="text" id="fullName" placeholder="Enter Your Name"><br   />
+    <button onclick="Showgreeting()">Tap</button><br   />
+
+    <div id="greeting"></div><br   /><br />
+
+
+    <!-- Q13 -->
+     <img src="sir-simo-BbYXVyJFytg-unsplash.jpg" alt="" id="profilePic" width="200px">
+     <button onclick="changeImage()">Change Image</button>
+
+
+     <!-- Q14 -->
+     <p class="highlight" onclick="colorOrange('orange')">
+  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+</p>
+<p class="highlight">
+  Cumque rem quam natus voluptates ea pariatur recusandae distinctio, officia minima dignissimos.
+</p>
+
+
+<!-- Q15 -->
+ <input type="checkbox" id="agree">
+ <label for="agree">I agree to the terms</label>
+ <button onclick="Checkagreement()">Check</button>
+ <p id="result"></p>
+
+
+ <!-- Q16 -->
+ <select id="options">
+  <option value="HTML">HTML</option>
+  <option value="CSS">CSS</option>
+  <option value="JavaScript">JavaScript</option>
+</select>
+<button onclick="showSelected()">Show</button>
+<span id="selectedValue"></span><br   /><br   />
+
+
+<!--Q17-->
+<button onclick="showDateTime()">Show Date & Time</button>
+<p id="dateTime"></p>
+
+
+<!-- Q18 -->
+ <p id="togglePara">This is a paragraph that will be hidden.</p>
+ <button onclick="hidePara()">Hide</button><br   />
+
+
+ <!-- Q19 -->
+ <input type="number" id="age" placeholder="Enter your age">
+<button onclick="checkAge()">Check</button>
+<span id="result"></span><br   />
+
+
+<!-- Q20 -->
+ <input type="text" id="searchBox" placeholder="Search something...">
+<button onclick="clearBox()">Clear</button>
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
